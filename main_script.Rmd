@@ -1,0 +1,70 @@
+---
+title:
+author: 
+date: "`r Sys.Date()`"
+knit: (function(inputFile, encoding) {
+  rmarkdown::render(inputFile, encoding = "UTF-8",
+  output_dir = here::here ("results"),
+  output_file = paste0(Sys.Date(), ".html")) })
+output:
+  html_document:
+    theme: default
+    highlight: tango
+    css: "style.css"
+    toc: true
+    toc_float: true
+    number_sections: true
+    includes:
+      after_body: "footer.html"
+    df_print: paged
+    code_folding: show
+    code_download: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo    = TRUE,
+  warning = FALSE,
+  message = FALSE,
+  fig.path = "results/"
+)
+```
+
+## Introduction
+
+Briefly describe the purpose of this analysis.
+
+## Libraries
+
+```{r libraries}
+# Add required libraries here, e.g.:
+# library(tidyverse)
+# library(ggplot2)
+library(here)
+```
+
+## Data Wrangling
+
+```{r load-data}
+# Example: read a CSV file from the data/ directory
+# df <- read.csv("data/your_file.csv")
+```
+
+## Analysis
+
+```{r analysis}
+# Add your analysis code here
+```
+
+## Results
+
+Summarise the key findings of your analysis.
+
+# Citations
+
+
+## Session Info
+
+```{r session-info}
+sessionInfo()
+```
